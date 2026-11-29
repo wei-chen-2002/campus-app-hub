@@ -8,5 +8,6 @@
 引入方式：
 
 ```js
-import 'https://cdn.jsdelivr.net/gh/wei-chen-2002/campus-app-hub@main/index.js'
+import 'https://cdn.jsdelivr.net/gh/wei-chen-2002/campus-app-hub@v0.3.5/index.js'
+
 ```

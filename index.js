@@ -25767,15 +25767,15 @@ function j_(t, a) {
     privateParts: {
       pussy: a.隐私部位?.小穴 || "",
       anus: a.隐私部位?.菊穴 || "",
-      // 兼容两种写法：隐私部位.能力 或 角色.能力
-      ability: String(a.隐私部位?.能力 ?? a.能力 ?? "").trim()
+      // 兼容两种写法：隐私部位.名器 或 角色.名器
+      ability: String(a.隐私部位?.名器 ?? a.名器 ?? "").trim()
     },
     privateProfile: {
       isVirgin: typeof i.是否处女 == "boolean" ? i.是否处女 : !0,
       fetishTags: c,
       sexCount: Number(i.经验次数 || 0),
-      socialCount: w_(i.社交人数 ?? a.社交人数),
-      recentBehavior: String(i.近期行为记录 ?? a.近期行为记录 ?? "").trim()
+      socialCount: w_(i.经验人数 ?? a.经验人数),
+      recentBehavior: String(i.近期性行为记录 ?? a.近期性行为记录 ?? "").trim()
     },
     lifeLevel: String(a.生命等级 ?? "").trim(),
     charm: Xj(a.魅力, 100)
